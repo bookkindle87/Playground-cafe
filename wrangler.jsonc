@@ -1,0 +1,7 @@
+{
+  // Sinkron dengan konfigurasi wrangler.toml sebelumnya untuk project Playground-cafe
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "playground-cafe",
+  "compatibility_date": "2026-12-26",
+  "pages_build_output_dir": "."
+}
